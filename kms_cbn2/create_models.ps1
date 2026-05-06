@@ -1,0 +1,14 @@
+php artisan make:model Subject -m
+php artisan make:model Chapter -m
+php artisan make:model Subchapter -m
+php artisan make:model Event -m
+php artisan make:model Material -m
+php artisan make:model Mission -m
+php artisan make:model MissionUser -m
+php artisan make:model Point -m
+php artisan make:model Badge -m
+php artisan make:model UserBadge -m
+php artisan make:model Level -m
+php artisan make:model Reflection -m
+php artisan make:model Comment -m
+php artisan make:model ActivityLog -m
